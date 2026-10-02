@@ -26,7 +26,6 @@ test('Kiểm thử tự động - Danh sách đánh giá kết thúc', async ({ 
   await loginPage.login('trinh.vo', 'abcd@1234');
   // 3. Kiểm tra URL thay đổi sau khi đăng nhập thành công
   await expect(page).toHaveURL(/.*giao-viec\/thong-ke-giao-viec-ca-nhan.*/);
-
   // Vào Quản lý dự án
   const dashboardPage = new DashboardPage(page);
   await dashboardPage.clickQuanLyDuAn();
@@ -57,5 +56,5 @@ test('Kiểm thử tự động - Danh sách đánh giá kết thúc', async ({ 
       }
     };
   
-});
+}); 
 
