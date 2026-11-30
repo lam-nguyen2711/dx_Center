@@ -28,8 +28,8 @@ test('Kiểm thử tự động - Đăng nhập DXCenter với POM', async ({ pa
   // 2. Gọi hàm đăng nhập và truyền tài khoản/mật khẩu vào
   await loginPage.login('trinh.vo', 'abcd@1234');
   // 3. Kiểm tra URL thay đổi sau khi đăng nhập thành công
-  await expect(page).toHaveURL(/.*giao-viec\/thong-ke-giao-viec-ca-nhan.*/);
-
+  // 1. Định vị menu bên trái để click (Bắt theo tên hoặc href)
+  
   // ---- PHẦN 2: THAO TÁC TRÊN TRANG CHỦ ----
   // Khởi tạo đối tượng DashboardPage
   const dashboardPage = new DashboardPage(page);

@@ -20,7 +20,6 @@ export class HopDongPage {
       page.getByText('Chi tiết', { exact: true })
     );
   }
-
   /**
    * Điều hướng vào trang danh sách Hợp đồng
    */
@@ -47,7 +46,6 @@ async xemChiTietHopDong(index?: number) {
     if (tongSoDong === 0) {
       throw new Error('Bảng hợp đồng không có dữ liệu để xem chi tiết.');
     }
-
     // 1. Xác định dòng được chọn
     const viTri = index !== undefined ? index : Math.floor(Math.random() * tongSoDong);
     const dongDuocChon = this.danhSachDong.nth(viTri);
@@ -68,4 +66,5 @@ async xemChiTietHopDong(index?: number) {
     // 6. Chờ tải xong trang chi tiết
     await this.page.waitForLoadState('networkidle');
   }
+  
 }
